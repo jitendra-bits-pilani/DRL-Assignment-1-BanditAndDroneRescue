@@ -1,0 +1,6 @@
+strategy,final_reward,convergence
+Immediate Exploitation,518.6000000000001,37.0
+Epsilon-Greedy (ε=10%),497.40000000000003,72.0
+Epsilon-Greedy (ε=1%),461.10000000000014,
+Epsilon-Greedy (ε=50%),470.3000000000002,143.0
+UCB1,477.99999999999983,668.0
